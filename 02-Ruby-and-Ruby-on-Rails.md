@@ -27,7 +27,7 @@ Install the latest stable version of Ruby.
 $ rvm install 2.2.2
 ```
 
-If `rvm install 2.1.2` says `autoreconf was not found in the PATH`...
+If `rvm install 2.2.2` says `autoreconf was not found in the PATH`...
 
 ```shell
 $ brew install automake
