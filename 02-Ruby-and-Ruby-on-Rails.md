@@ -24,10 +24,10 @@ $ rvm autolibs homebrew
 Install the latest stable version of Ruby.
 
 ```shell
-$ rvm install 2.2.2
+$ rvm install 2.2.4
 ```
 
-If `rvm install 2.2.2` says `autoreconf was not found in the PATH`...
+If `rvm install 2.2.4` says `autoreconf was not found in the PATH`...
 
 ```shell
 $ brew install automake
@@ -37,7 +37,7 @@ $ brew install automake
 
 Now that it's installed, we'll tell RVM to use this version of Ruby by default:
 ```shell
-$ rvm --default use 2.2.2
+$ rvm --default use 2.2.4
 ```
 
 # Rubygems
